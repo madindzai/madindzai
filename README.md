@@ -1,16 +1,21 @@
-## Hi there 👋
+# MADINDZ
 
-<!--
-**madindzai/madindzai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+مساعد ذكي بالدارجة الجزائرية، يوصّل نتيجة واجدة بلا تعقيد.
 
-Here are some ideas to get you started:
+## الرؤية
+قلب واحد يفهم كل واحد: دردشة وصوت بالدارجة، بصوت ثابت واحد، وخدمات عملية بلا بيع ولا إعلانات ولا بيانات مالية.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## التقنيات
+JavaScript · Cloudflare Pages · Workers · D1 · KV · Queues · Vectorize · Turnstile
+
+## مبادئ ثابتة
+- النتيجة قبل الشرح.
+- صفر دولار: مسارات مجانية رسمية فقط، بلا شراء Credits وبلا وعد سعة.
+- لا نشر ولا حذف ولا تعديل خارجي دون موافقة صريحة.
+- الأسرار في Cloudflare Worker Secrets فقط.
+
+## الروابط
+- الموقع: https://madindz.eu.org
+- Studio: https://studio.madindz.eu.org
+- المستودع الرئيسي: https://github.com/madindzai/madindz
+- التواصل: content@madindz.eu.org
